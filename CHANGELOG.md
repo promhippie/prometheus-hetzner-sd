@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.27.1](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.27.0...v2.27.1) (2026-11-30)
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([d1f5d36](https://github.com/promhippie/prometheus-hetzner-sd/commit/d1f5d3629965c6d14ed8de5c4e0e3760e76bb1d5))
+
 ## [2.27.0](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.26.0...v2.27.0) (2026-11-23)
 
 ### Features
