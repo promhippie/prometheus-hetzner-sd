@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.28.0](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.27.1...v2.28.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([#588](https://github.com/promhippie/prometheus-hetzner-sd/issues/588)) ([b93fc92](https://github.com/promhippie/prometheus-hetzner-sd/commit/b93fc925de737ab1933458ed3a8dd9f0bf472811))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([9ced228](https://github.com/promhippie/prometheus-hetzner-sd/commit/9ced228a8fe8dfb82513873cf412803c740d9995))
+
 ## [2.27.1](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.27.0...v2.27.1) (2026-11-30)
 
 ### Bugfixes
