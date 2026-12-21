@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.30.0](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.29.0...v2.30.0) (2026-12-21)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.16.0 ([#618](https://github.com/promhippie/prometheus-hetzner-sd/issues/618)) ([d21c22c](https://github.com/promhippie/prometheus-hetzner-sd/commit/d21c22cb3deb05f5db036f364c40a81507aa1dc4))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#611](https://github.com/promhippie/prometheus-hetzner-sd/issues/611)) ([52e0b5d](https://github.com/promhippie/prometheus-hetzner-sd/commit/52e0b5dfa2454440d32e4848074c95b529dfae05))
+* **deps:** update golang:1.27.5-alpine docker digest to 5f45016 ([#612](https://github.com/promhippie/prometheus-hetzner-sd/issues/612)) ([a118ba5](https://github.com/promhippie/prometheus-hetzner-sd/commit/a118ba5199ff75a884005a63580d1f42071401c7))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#615](https://github.com/promhippie/prometheus-hetzner-sd/issues/615)) ([7f3f542](https://github.com/promhippie/prometheus-hetzner-sd/commit/7f3f54247042e2b1b8226bb7138a0459d730269a))
+
 ## [2.29.0](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.28.0...v2.29.0) (2026-12-15)
 
 ### Features
