@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.31.0](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.30.0...v2.31.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/prometheus/common to v0.75.0 ([#626](https://github.com/promhippie/prometheus-hetzner-sd/issues/626)) ([53877b4](https://github.com/promhippie/prometheus-hetzner-sd/commit/53877b40052a5caac19b48cf759b782c0aa947c2))
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#629](https://github.com/promhippie/prometheus-hetzner-sd/issues/629)) ([a74420a](https://github.com/promhippie/prometheus-hetzner-sd/commit/a74420a48f5a95d1b403dda02a50928fda8d526f))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#621](https://github.com/promhippie/prometheus-hetzner-sd/issues/621)) ([3cd6e26](https://github.com/promhippie/prometheus-hetzner-sd/commit/3cd6e26c6824b9050ad0be8f69fdaeb31b5e1657))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#625](https://github.com/promhippie/prometheus-hetzner-sd/issues/625)) ([8c11826](https://github.com/promhippie/prometheus-hetzner-sd/commit/8c118261206216fb09393aaefc630da0ade5acff))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#628](https://github.com/promhippie/prometheus-hetzner-sd/issues/628)) ([00905d2](https://github.com/promhippie/prometheus-hetzner-sd/commit/00905d2ea1c075d147996a87b1a11ce283a16764))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#631](https://github.com/promhippie/prometheus-hetzner-sd/issues/631)) ([14e277f](https://github.com/promhippie/prometheus-hetzner-sd/commit/14e277fe19c6225e85aea81dd7847320d0f95510))
+
 ## [2.30.0](https://github.com/promhippie/prometheus-hetzner-sd/compare/v2.29.0...v2.30.0) (2026-12-21)
 
 ### Features
